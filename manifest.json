@@ -1,0 +1,9 @@
+{
+  "id": "vim-esc-suggest",
+  "name": "Vim Esc with Suggestions",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Make Esc exit Vim insert mode even while the suggestion dropdown is open. Shift+Esc closes the dropdown only (original behavior).",
+  "author": "Endermanbugzjfc",
+  "isDesktopOnly": false
+}
